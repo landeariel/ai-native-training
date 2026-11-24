@@ -1,0 +1,407 @@
+[
+  {
+    "setup": "A",
+    "round": 1,
+    "question": 1,
+    "input_tokens": 16410,
+    "output_tokens": 134,
+    "cost": 0.001708,
+    "answer": "If no Equity Financing, Liquidity Event, or Dissolution Event has occurred on or before December 31, 2017, the Company will automatically issue to the Investor a number of Conversion Shares equal to the Purchase Amount (plus all accrued unpaid Dividends) divided by the Conversion Price, subject to a valuation cap of Fifty Million United States Dollars ($50,000,000)."
+  },
+  {
+    "setup": "A",
+    "round": 2,
+    "question": 1,
+    "input_tokens": 16410,
+    "output_tokens": 123,
+    "cost": 0.0017025,
+    "answer": "If no Equity Financing, Liquidity Event, or Dissolution Event has occurred by December 31, 2017, the Company will automatically issue the Investor Conversion Shares equal to the Purchase Amount (plus accrued unpaid Dividends) divided by the Conversion Price, subject to a valuation cap of $50,000,000 (Section 1(d))."
+  },
+  {
+    "setup": "A",
+    "round": 3,
+    "question": 1,
+    "input_tokens": 16410,
+    "output_tokens": 130,
+    "cost": 0.001706,
+    "answer": "If no Equity Financing, Liquidity Event, or Dissolution Event has occurred on or before December 31, 2017, the Company will automatically issue to the Investor a number of Conversion Shares equal to the Purchase Amount (plus all accrued unpaid Dividends) divided by the Conversion Price, subject to a valuation cap of $50,000,000 (Section 1(d))."
+  },
+  {
+    "setup": "A",
+    "round": 1,
+    "question": 2,
+    "input_tokens": 16396,
+    "output_tokens": 86,
+    "cost": 0.0016826000000000002,
+    "answer": "Yes, under Section 6(d), the Investor may assign this Instrument and its rights without the Company's consent to any entity that directly or indirectly controls, is controlled by, or is under common control with the Investor, including certain venture capital funds sharing the same management company."
+  },
+  {
+    "setup": "A",
+    "round": 2,
+    "question": 2,
+    "input_tokens": 16396,
+    "output_tokens": 98,
+    "cost": 0.0016886000000000002,
+    "answer": "Yes, under Section 6(d), the Investor may assign the Instrument and its rights without the Company's consent to any entity that directly or indirectly controls, is controlled by, or is under common control with the Investor, including certain general partners, managing members, officers, directors, and affiliated venture capital funds."
+  },
+  {
+    "setup": "A",
+    "round": 3,
+    "question": 2,
+    "input_tokens": 16396,
+    "output_tokens": 124,
+    "cost": 0.0017016000000000002,
+    "answer": "Yes, the Investor may assign this Instrument and its rights without the Company's consent to any entity that directly or indirectly controls, is controlled by, or is under common control with the Investor, including a general partner, managing member, officer or director of the Investor, or a venture capital fund controlled by or sharing a management company with the Investor, but any other transfer requires the Company's prior written consent."
+  },
+  {
+    "setup": "A",
+    "round": 1,
+    "question": 3,
+    "input_tokens": 16393,
+    "output_tokens": 35,
+    "cost": 0.0016568000000000002,
+    "answer": "The agreement is governed by the laws of the State of California, and the parties waive all rights to trial by jury."
+  },
+  {
+    "setup": "A",
+    "round": 2,
+    "question": 3,
+    "input_tokens": 16393,
+    "output_tokens": 35,
+    "cost": 0.0016568000000000002,
+    "answer": "The agreement is governed by the laws of the State of California, and the parties waive all rights to trial by jury."
+  },
+  {
+    "setup": "A",
+    "round": 3,
+    "question": 3,
+    "input_tokens": 16393,
+    "output_tokens": 35,
+    "cost": 0.0016568000000000002,
+    "answer": "The agreement is governed by the laws of the State of California, and the parties waive all rights to trial by jury."
+  },
+  {
+    "setup": "A",
+    "round": 1,
+    "question": 4,
+    "input_tokens": 16419,
+    "output_tokens": 83,
+    "cost": 0.0016834,
+    "answer": "Sale Date of January 20, 2017 falls after January 15, 2017 but on or before January 31, 2017, so the Discount Rate is 20%, making the Conversion Price $8.00 \u00d7 (100% \u2212 20%) = $6.40 per share."
+  },
+  {
+    "setup": "A",
+    "round": 2,
+    "question": 4,
+    "input_tokens": 16419,
+    "output_tokens": 84,
+    "cost": 0.0016839000000000001,
+    "answer": "The Sale Date of January 20, 2017 falls after January 15, 2017 but on or before January 31, 2017, so the Discount Rate is 20%, making the Conversion Price $8.00 \u00d7 (100% \u2212 20%) = $6.40 per share."
+  },
+  {
+    "setup": "A",
+    "round": 3,
+    "question": 4,
+    "input_tokens": 16419,
+    "output_tokens": 83,
+    "cost": 0.0016834,
+    "answer": "Sale Date January 20, 2017 falls after January 15, 2017 but on or before January 31, 2017, so the Discount Rate is 20%, and the Conversion Price is $8.00 \u00d7 (100% \u2212 20%) = $6.40 per share."
+  },
+  {
+    "setup": "A",
+    "round": 1,
+    "question": 5,
+    "input_tokens": 16396,
+    "output_tokens": 94,
+    "cost": 0.0016866000000000001,
+    "answer": "The provided text does not state a fixed price per share of common stock for YayYo's Regulation A+ offering; the price is defined only as the Offering Price, which is the initial price per share offered to the public in the Equity Financing, and the Discount Rate and Conversion Price are calculated from it."
+  },
+  {
+    "setup": "A",
+    "round": 2,
+    "question": 5,
+    "input_tokens": 16396,
+    "output_tokens": 72,
+    "cost": 0.0016756000000000002,
+    "answer": "The provided text does not state a fixed price per share of common stock for YayYo's Regulation A+ offering; the price is defined only as the Offering Price, the initial price per share offered to the public, which is not specified in the contract."
+  },
+  {
+    "setup": "A",
+    "round": 3,
+    "question": 5,
+    "input_tokens": 16396,
+    "output_tokens": 84,
+    "cost": 0.0016816000000000001,
+    "answer": "The provided text does not state a fixed price per share of common stock for YayYo's Regulation A+ offering; the Offering Price is defined only as the initial price per share offered to the public in the Equity Financing, and the example given ($8.00) is hypothetical."
+  },
+  {
+    "setup": "B",
+    "round": 1,
+    "question": 1,
+    "input_tokens": 3671,
+    "output_tokens": 124,
+    "cost": 0.0004291,
+    "answer": "If no Equity Financing, Liquidity Event, or Dissolution Event has occurred on or before December 31, 2017, the Company will automatically issue to the Investor a number of Conversion Shares equal to the Purchase Amount (plus all accrued unpaid Dividends thereon) divided by the Conversion Price, subject to a valuation cap of $50,000,000."
+  },
+  {
+    "setup": "B",
+    "round": 2,
+    "question": 1,
+    "input_tokens": 3671,
+    "output_tokens": 121,
+    "cost": 0.00042760000000000004,
+    "answer": "If no Equity Financing, Liquidity Event, or Dissolution Event has occurred on or before December 31, 2017, the Company will automatically issue to the Investor a number of Conversion Shares equal to the Purchase Amount (plus all accrued unpaid Dividends) divided by the Conversion Price, subject to a valuation cap of $50,000,000."
+  },
+  {
+    "setup": "B",
+    "round": 3,
+    "question": 1,
+    "input_tokens": 3671,
+    "output_tokens": 119,
+    "cost": 0.0004266,
+    "answer": "If no Equity Financing, Liquidity Event, or Dissolution Event has occurred by December 31, 2017, the Company will automatically issue to the Investor a number of Conversion Shares equal to the Purchase Amount (plus all accrued unpaid Dividends) divided by the Conversion Price, subject to a valuation cap of $50,000,000."
+  },
+  {
+    "setup": "B",
+    "round": 1,
+    "question": 2,
+    "input_tokens": 3657,
+    "output_tokens": 94,
+    "cost": 0.00041270000000000006,
+    "answer": "Yes, the Investor may assign this Instrument without the Company's consent to any entity that directly or indirectly controls, is controlled by, or is under common control with the Investor, including its general partners, managing members, officers, directors, or certain venture capital funds sharing control or management with the Investor."
+  },
+  {
+    "setup": "B",
+    "round": 2,
+    "question": 2,
+    "input_tokens": 3657,
+    "output_tokens": 94,
+    "cost": 0.00041270000000000006,
+    "answer": "Yes, the Investor may assign this Instrument without the Company's consent to any entity that directly or indirectly controls, is controlled by, or is under common control with the Investor, including its general partners, managing members, officers, directors, or certain venture capital funds sharing control or management with the Investor."
+  },
+  {
+    "setup": "B",
+    "round": 3,
+    "question": 2,
+    "input_tokens": 3657,
+    "output_tokens": 93,
+    "cost": 0.00041220000000000004,
+    "answer": "Yes, the Investor may assign this Instrument without the Company's consent to any entity that directly or indirectly controls, is controlled by, or is under common control with the Investor, including general partners, managing members, officers, directors, or certain venture capital funds sharing control or management with the Investor."
+  },
+  {
+    "setup": "B",
+    "round": 1,
+    "question": 3,
+    "input_tokens": 3654,
+    "output_tokens": 48,
+    "cost": 0.00038940000000000003,
+    "answer": "The agreement is governed by the laws of the State of California, and the parties waive all rights to trial by jury, so disputes cannot go to a jury."
+  },
+  {
+    "setup": "B",
+    "round": 2,
+    "question": 3,
+    "input_tokens": 3654,
+    "output_tokens": 48,
+    "cost": 0.00038940000000000003,
+    "answer": "The agreement is governed by the laws of the State of California, and the parties waive all rights to trial by jury, so disputes cannot go to a jury."
+  },
+  {
+    "setup": "B",
+    "round": 3,
+    "question": 3,
+    "input_tokens": 3654,
+    "output_tokens": 48,
+    "cost": 0.00038940000000000003,
+    "answer": "The agreement is governed by the laws of the State of California, and the parties waive all rights to trial by jury, so disputes cannot go to a jury."
+  },
+  {
+    "setup": "B",
+    "round": 1,
+    "question": 4,
+    "input_tokens": 3680,
+    "output_tokens": 64,
+    "cost": 0.0004,
+    "answer": "The provided text does not contain the answer, because the conversion price depends on the investor's applicable Discount Rate, which is not stated in the contract, and the contract does not refer to a \"Sale Date.\""
+  },
+  {
+    "setup": "B",
+    "round": 2,
+    "question": 4,
+    "input_tokens": 3680,
+    "output_tokens": 69,
+    "cost": 0.0004025,
+    "answer": "The provided text does not contain the answer, because the Conversion Price depends on the applicable Discount Rate for the investor, which is not specified in the contract text, and the contract does not define or reference a \"Sale Date.\""
+  },
+  {
+    "setup": "B",
+    "round": 3,
+    "question": 4,
+    "input_tokens": 3680,
+    "output_tokens": 69,
+    "cost": 0.0004025,
+    "answer": "The provided text does not contain the answer, because the conversion price depends on the applicable Discount Rate for the investor, which is not specified in the contract text provided, and the contract does not define or reference a \"Sale Date.\""
+  },
+  {
+    "setup": "B",
+    "round": 1,
+    "question": 5,
+    "input_tokens": 3657,
+    "output_tokens": 81,
+    "cost": 0.00040620000000000006,
+    "answer": "The provided contract text does not state the price per share of common stock in YayYo's Regulation A+ offering, since it only defines the Conversion Price by reference to the Offering Price offered to the public and gives a hypothetical example of $8.00 per share."
+  },
+  {
+    "setup": "B",
+    "round": 2,
+    "question": 5,
+    "input_tokens": 3657,
+    "output_tokens": 63,
+    "cost": 0.00039720000000000006,
+    "answer": "The provided text does not state a price per share of common stock in YayYo's Regulation A+ offering, since the Conversion Price depends on the Offering Price per share, which is not specified in the contract."
+  },
+  {
+    "setup": "B",
+    "round": 3,
+    "question": 5,
+    "input_tokens": 3657,
+    "output_tokens": 84,
+    "cost": 0.00040770000000000004,
+    "answer": "The provided contract text does not state a price per share of common stock in any Regulation A+ offering, since the Offering Price is defined only as the price \"offered to the public in connection with an Equity Financing\" and no specific figure or company name \"YayYo\" appears in the text."
+  },
+  {
+    "setup": "C",
+    "round": 1,
+    "question": 1,
+    "input_tokens": 5449,
+    "output_tokens": 53,
+    "cost": 0.0005714,
+    "answer": "The provided text does not contain the answer, as it does not mention a December 31, 2017 date or describe any Liquidity Event or Dissolution Event consequences."
+  },
+  {
+    "setup": "C",
+    "round": 2,
+    "question": 1,
+    "input_tokens": 5449,
+    "output_tokens": 69,
+    "cost": 0.0005794,
+    "answer": "The provided text does not contain the answer, as it does not mention a December 31, 2017 deadline or address what happens if no Equity Financing, Liquidity Event, or Dissolution Event occurs by that date."
+  },
+  {
+    "setup": "C",
+    "round": 3,
+    "question": 1,
+    "input_tokens": 5449,
+    "output_tokens": 51,
+    "cost": 0.0005704,
+    "answer": "The provided text does not contain the answer, as it does not mention a December 31, 2017 date or any Liquidity Event or Dissolution Event provisions."
+  },
+  {
+    "setup": "C",
+    "round": 1,
+    "question": 2,
+    "input_tokens": 5435,
+    "output_tokens": 103,
+    "cost": 0.000595,
+    "answer": "The provided text does not contain an explicit answer about whether the investor can transfer the SAFE without the Company's consent, though Section 5(b) states the Investor is purchasing for investment and has no present intention of selling or distributing it, and Section 5(j) notes the securities cannot be resold unless registered or exempt."
+  },
+  {
+    "setup": "C",
+    "round": 2,
+    "question": 2,
+    "input_tokens": 5435,
+    "output_tokens": 92,
+    "cost": 0.0005895,
+    "answer": "The provided text does not contain an answer to whether the investor can transfer the SAFE without the Company's consent, though it does state that the Securities cannot be resold unless registered or exempt, and that a non-U.S. investor may not sell to a U.S. person during the distribution compliance period."
+  },
+  {
+    "setup": "C",
+    "round": 3,
+    "question": 2,
+    "input_tokens": 5435,
+    "output_tokens": 104,
+    "cost": 0.0005955,
+    "answer": "The provided text does not contain an answer to whether the investor can transfer the SAFE to someone else without the Company's consent, though Section 5(b) and 5(j) restrict resale absent registration or an available exemption, and Section 5(l)(vi) and (vii) impose transfer limits for non-U.S. investors."
+  },
+  {
+    "setup": "C",
+    "round": 1,
+    "question": 3,
+    "input_tokens": 5432,
+    "output_tokens": 37,
+    "cost": 0.0005617,
+    "answer": "The provided contract text does not contain any governing law or jury trial provisions, so the answer is not in the provided text."
+  },
+  {
+    "setup": "C",
+    "round": 2,
+    "question": 3,
+    "input_tokens": 5432,
+    "output_tokens": 34,
+    "cost": 0.0005602000000000001,
+    "answer": "The provided text does not contain any governing law or jury trial provision, so the answer is not in the provided text."
+  },
+  {
+    "setup": "C",
+    "round": 3,
+    "question": 3,
+    "input_tokens": 5432,
+    "output_tokens": 37,
+    "cost": 0.0005617,
+    "answer": "The provided contract text does not contain any governing law or jury trial provisions, so the answer is not in the provided text."
+  },
+  {
+    "setup": "C",
+    "round": 1,
+    "question": 4,
+    "input_tokens": 5458,
+    "output_tokens": 52,
+    "cost": 0.0005718,
+    "answer": "The answer is not in the provided text, because the contract does not define a \"Sale Date\" or specify a Conversion Price calculation based on a per-share price of $8."
+  },
+  {
+    "setup": "C",
+    "round": 2,
+    "question": 4,
+    "input_tokens": 5458,
+    "output_tokens": 51,
+    "cost": 0.0005713000000000001,
+    "answer": "The provided text does not contain the answer, as it does not define a \"Sale Date\" or specify a Conversion Price calculation based on a per-share price of $8."
+  },
+  {
+    "setup": "C",
+    "round": 3,
+    "question": 4,
+    "input_tokens": 5458,
+    "output_tokens": 55,
+    "cost": 0.0005733000000000001,
+    "answer": "The provided text does not contain the answer, because it does not define \"Sale Date\" or specify a Conversion Price calculation based on a sale date or a per-share price of $8."
+  },
+  {
+    "setup": "C",
+    "round": 1,
+    "question": 5,
+    "input_tokens": 5435,
+    "output_tokens": 35,
+    "cost": 0.000561,
+    "answer": "The provided contract text does not state a price per share of common stock for YayYo's Regulation A+ offering."
+  },
+  {
+    "setup": "C",
+    "round": 2,
+    "question": 5,
+    "input_tokens": 5435,
+    "output_tokens": 71,
+    "cost": 0.000579,
+    "answer": "The provided contract text does not state the price per share of common stock in the Regulation A+ offering; it only mentions the offering size of up to $50,000,000 and the par value of $0.0001 per share for the Common Stock."
+  },
+  {
+    "setup": "C",
+    "round": 3,
+    "question": 5,
+    "input_tokens": 5435,
+    "output_tokens": 74,
+    "cost": 0.0005805,
+    "answer": "The provided text does not state a price per share for the common stock in the Regulation A+ offering; it only mentions an offering of up to $50,000,000 of common stock and the \"Conversion Price\" without specifying a per-share offering price."
+  }
+]
