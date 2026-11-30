@@ -16,3 +16,5 @@ Per question:
 - **Valuation cap**: correct needs #7. $50,000,000 from #10 alone is wrong.
 
 I grade from the log (which sections each run opened), not from the answer text alone.
+
+"Opened" means a read_section call on that section. A search snippet does not count: it has to read the right section.
